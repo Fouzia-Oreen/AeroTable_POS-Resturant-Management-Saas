@@ -1,27 +1,17 @@
-# 🍽️ Dinevora POS — Smart Restaurant POS & Management System
+# 🍽️ AeroTable POS — Smart Restaurant POS & Management System
 
 > **Transform the way you run your restaurant with a modern, lightning-fast, cloud-powered Restaurant POS built for speed, scalability, and seamless operations.**
 
 <p align="center">
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js\&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge\&logo=react\&logoColor=000)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=node.js\&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge\&logo=express\&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge\&logo=socket.io\&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-success?style=for-the-badge)
-
+![AeroTable](https://res.cloudinary.com/fouziaoreen/image/upload/v1782935274/Group_1321315063_qi61gb.png)
 </p>
 
 ---
 
-# ✨ Why Dinevora POS?
+# ✨ Why AeroTable POS?
 
-Running a successful restaurant requires speed, precision, and coordination. **Dinevora POS** is built specifically for restaurants, cafés, bakeries, food trucks, cloud kitchens, and multi-branch businesses that need a reliable system to manage every aspect of daily operations.
+Running a successful restaurant requires speed, precision, and coordination. **AeroTable POS** is built specifically for restaurants, cafés, bakeries, food trucks, cloud kitchens, and multi-branch businesses that need a reliable system to manage every aspect of daily operations.
 
 From the dining floor to the kitchen and management office, everyone stays connected through one intelligent platform.
 
@@ -190,7 +180,7 @@ From the dining floor to the kitchen and management office, everyone stays conne
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/dinevora-pos.git
+git clone https://github.com/Fouzia-Oreen/AeroTable_POS--Resturant-Management-Saas
 
 # Navigate into the project
 cd dinevora-pos
@@ -214,11 +204,11 @@ docker compose up -d
 
 | Role    | Email                                               | Password |
 | ------- | --------------------------------------------------- | -------- |
-| Admin   | [admin@dinevora.com](mailto:admin@dinevora.com)     | admin123 |
-| Manager | [manager@dinevora.com](mailto:manager@dinevora.com) | admin123 |
-| Waiter  | [waiter@dinevora.com](mailto:waiter@dinevora.com)   | admin123 |
-| Cashier | [cashier@dinevora.com](mailto:cashier@dinevora.com) | admin123 |
-| Kitchen | [kitchen@dinevora.com](mailto:kitchen@dinevora.com) | admin123 |
+| Admin   | [admin@aerotable.com](mailto:admin@dinevora.com)     | admin123 |
+| Manager | [manager@aerotable.com](mailto:manager@dinevora.com) | admin123 |
+| Waiter  | [waiter@aerotable.com](mailto:waiter@dinevora.com)   | admin123 |
+| Cashier | [cashier@aerotable.com](mailto:cashier@dinevora.com) | admin123 |
+| Kitchen | [kitchen@aerotable.com](mailto:kitchen@dinevora.com) | admin123 |
 
 ---
 
@@ -272,7 +262,7 @@ docker compose up -d
 # 📁 Project Structure
 
 ```text
-dinevora-pos/
+aerotable-pos/
 │
 ├── client/
 │   ├── app/
@@ -353,7 +343,7 @@ You are free to use, modify, distribute, and build commercial applications while
 
 # ❤️ Built for Restaurants That Demand Speed
 
-**Dinevora POS** isn't just another Point of Sale system—it's a complete restaurant management ecosystem engineered to simplify operations, improve customer experiences, and help restaurants grow smarter every day.
+**AeroTable POS** isn't just another Point of Sale system—it's a complete restaurant management ecosystem engineered to simplify operations, improve customer experiences, and help restaurants grow smarter every day.
 
 ---
 
