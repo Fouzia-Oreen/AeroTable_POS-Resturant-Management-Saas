@@ -1,12 +1,22 @@
-# 🍽️ AeroTable POS — Smart Restaurant POS & Management System
 
-> **Transform the way you run your restaurant with a modern, lightning-fast, cloud-powered Restaurant POS built for speed, scalability, and seamless operations.**
+<div align="center">
+<p align="center">
+  <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1783363945/aerotable_vnutet.png" alt="OrganicFarm Logo" height="70">
+</p>
+
+<h1>AeroTable POS — Smart Restaurant POS & Management System</h1>
+
+<p>
+<strong>Transform the way you run your restaurant with a modern, lightning-fast, cloud-powered Restaurant POS built for speed, scalability, and seamless operations.</strong>
+</p>
+<br>
 
 <p align="center">
 
 ![AeroTable](https://res.cloudinary.com/fouziaoreen/image/upload/v1782935274/Group_1321315063_qi61gb.png)
 </p>
 
+</div>
 ---
 
 # ✨ Why AeroTable POS?
