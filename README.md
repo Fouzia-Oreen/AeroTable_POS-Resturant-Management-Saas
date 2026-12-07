@@ -1,7 +1,7 @@
 
 <div align="center">
 <p align="center">
-  <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1783363945/aerotable_vnutet.png" alt="OrganicFarm Logo" height="70">
+  <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1796659974/aerotable-logo_utgrhh.png" alt="OrganicFarm Logo" height="60">
 </p>
 
 <h1>AeroTable POS — Smart Restaurant POS & Management System</h1>
@@ -13,7 +13,7 @@
 
 <p align="center">
 
-![AeroTable](https://res.cloudinary.com/fouziaoreen/image/upload/v1782935274/Group_1321315063_qi61gb.png)
+![AeroTable](https://res.cloudinary.com/fouziaoreen/image/upload/v1796659976/AeroTable_Restaurant_Management_p3qucg.png)
 </p>
 
 </div>
