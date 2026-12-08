@@ -1,0 +1,22 @@
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: your-project
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: place_your_user_name
+      POSTGRES_PASSWORD: place_your_local_dev_password
+      POSTGRES_DB: place_your_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - your_project_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U your-project -d your_project_dev"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  your_project_postgres_data:
