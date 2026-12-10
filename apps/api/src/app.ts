@@ -24,9 +24,9 @@ app.use(express.urlencoded({ extended: true }));
 app.use(cookieParser());
 
 app.get("/", (_req, res) => {
-  res.json({
+  res.status(200).json({
     success: true,
-    name: "AeroTable API",
+    name: "AeroTable POS API",
     version: "1.0.0"
   });
 });

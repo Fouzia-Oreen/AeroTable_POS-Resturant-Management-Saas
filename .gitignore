@@ -1,16 +1,40 @@
+
+# Dependencies
 node_modules/
+
+# Next.js
 .next/
+out/
+
+# Build outputs
 dist/
 build/
 coverage/
 
+# Generated Prisma client
+# Keep generated client out of Git if generated during installation.
+# Prisma generate will recreate it.
+apps/api/src/generated/
+
+# Environment variables
 .env
 .env.*
 !.env.example
+!.env.local.example
 
+# Logs
 *.log
+npm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+
+# OS
 .DS_Store
 Thumbs.db
 
-.vscode/
-.idea/
+# Testing
+.nyc_output/
+playwright-report/
+test-results/

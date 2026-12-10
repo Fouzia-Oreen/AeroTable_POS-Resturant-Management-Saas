@@ -16,17 +16,23 @@ async function bootstrap() {
       console.log(`AeroTable API running on http://localhost:${PORT}`);
     });
 
-    const shutdown = async (signal: string) => {
+    const shutdown = (signal: string) => {
       console.log(`${signal} received. Shutting down...`);
 
       server.close(async () => {
-        await prisma.$disconnect();
-        process.exit(0);
+        try {
+          await prisma.$disconnect();
+          console.log("Database disconnected");
+          process.exit(0);
+        } catch (error) {
+          console.error("Shutdown failed:", error);
+          process.exit(1);
+        }
       });
     };
 
-    process.on("SIGINT", () => void shutdown("SIGINT"));
-    process.on("SIGTERM", () => void shutdown("SIGTERM"));
+    process.once("SIGINT", () => shutdown("SIGINT"));
+    process.once("SIGTERM", () => shutdown("SIGTERM"));
   } catch (error) {
     console.error("Application startup failed:", error);
 
